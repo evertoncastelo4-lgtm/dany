@@ -103,7 +103,7 @@ export default function App() {
     <div className="min-h-screen bg-white pb-8 font-sans">
       {/* Navbar */}
       <nav className="sticky top-0 z-50 bg-white border-b border-gray-100 px-4 h-[64px] flex items-center justify-between">
-        <div className="flex items-center">
+        <div className="flex items-center" translate="no">
           <span className="font-sans font-black text-[24px] tracking-tighter text-[#1a1a1a] leading-none">privacy</span>
           <span className="w-[5px] h-[5px] rounded-full bg-[#ff8a00] ml-[1px] mt-[14px]"></span>
         </div>
